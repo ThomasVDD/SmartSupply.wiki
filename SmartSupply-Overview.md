@@ -3,13 +3,14 @@ SmartSupply is a digital battery powered lab powersupply. It is Arduino compatib
 Specifications:
  * 0 - 1A,  steps of 1 mA  (10 bit DAC)
  * 0 - 20V, steps of 20 mV (10 bit DAC) (true 0V operation)
- * Current measurement: < 40mA:  10uA resolution (ina219)
+ * Voltage measurement: 20 mV resolution (10 bit ADC)
+ * Current measurement: 
+      -     < 40mA:  10uA resolution (ina219)
  			< 80mA:  20uA resolution (ina219)
  			< 160mA: 40uA resolution (ina219)
 			< 320mA: 80uA resolution (ina219)
 			> 320mA: 1mA  resolution (10 bit ADC)
- * Voltage measurement: 20 mV resolution (10 bit ADC)
- 
+
 Features: 
  * Constant voltage and constant current modes
  * Uses a low noise linear regulator, preceded by a tracking preregulator to minimize power dissipation
