@@ -17,7 +17,7 @@ Features:
  * Aluminium case end panel used as heatsink 
  * Use of handsolderable components to keep the project accessible 
  * Powered by ATMEGA328P, programmed with Arduino IDE
- * PC communication via Java aaplication over micro usb
+ * PC communication via Java application over micro usb
  * Powered by 2 protected 18650 Lithium Ion cells
 
 ![SmartSupply](https://github.com/ThomasVDD/SmartSupply/blob/master/Pictures/SmartSupply.png)
